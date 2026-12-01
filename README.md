@@ -87,6 +87,7 @@ Additional training: Product Design (Incubator Hub), Advanced Photoshop & Lightr
 Open to software development opportunities, cybersecurity collaborations, research projects and creative technology work.
 
 - **Personal LinkedIn:** [Nathaniel Daniel](https://www.linkedin.com/in/danielnathaniel/)
+- **Devpost:** [Hackathon projects](https://devpost.com/dynatech-labs)
 - **Company LinkedIn:** [DynaTech Labs](https://www.linkedin.com/company/dynatechlabs/)
 - **Website:** [Official portfolio](https://dynatech-website-eight.vercel.app/)
 - **Email:** [dynatechdesigns@gmail.com](mailto:dynatechdesigns@gmail.com)
