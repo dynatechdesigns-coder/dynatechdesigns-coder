@@ -20,7 +20,7 @@ I'm Nathaniel Daniel (Daniel Nathaniel Ayomide), a multidisciplinary software de
 
 I build web applications, AI-powered tools and automation platforms, with a growing focus on **AI security, application security and secure software engineering**. My background in graphic design and UI/UX helps me bring usability and visual clarity to technical products.
 
-I graduated from Prince Abubakar Audu University, Anyigba, in 2026 with Second Class Upper honours in Sociology. I'm currently completing the Google Cybersecurity Professional Certificate and applying what I learn through practical software security projects.
+I graduated from Prince Abubakar Audu University, Anyigba, in 2026 with Second Class Upper honours in Sociology. I earned the Google Cybersecurity Professional Certificate on December 1, 2026, and am applying my training through practical software security projects.
 
 ## Featured software projects
 
@@ -67,9 +67,16 @@ I graduated from Prince Abubakar Audu University, Anyigba, in 2026 with Second C
 ![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
 ![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white)
 
+## Certifications
+
+[![Google Cybersecurity Professional Certificate](https://img.shields.io/badge/Google-Cybersecurity%20Professional%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.credly.com/badges/df90510f-faf5-47bc-bebb-0ed3b15ac007)
+
+- **Google Cybersecurity Professional Certificate** — Google via Coursera, December 2026; all nine courses completed. [Verify credential](https://www.credly.com/badges/df90510f-faf5-47bc-bebb-0ed3b15ac007).
+- Training includes Linux, SQL, Python security automation, SIEM, IDS, security operations and incident response.
+- Grateful to DTA Nigeria and the Federal Ministry of Education for the learning opportunity.
+
 ## Current learning and research interests
 
-- Google Cybersecurity Professional Certificate — in progress.
 - AI-assisted vulnerability detection and secure code remediation.
 - AI model reliability and application security evaluation.
 - Secure development practices and Python-based security automation.
