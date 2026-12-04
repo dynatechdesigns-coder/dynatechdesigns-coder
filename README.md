@@ -10,7 +10,7 @@ Abuja, Nigeria
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-DynaTech%20Labs-2563EB?style=for-the-badge)](https://dynatech-website-eight.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nathaniel%20Daniel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielnathaniel/)
-[![X](https://img.shields.io/badge/X-@Dynatechdesign-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Dynatechdesign)
+[![X](https://img.shields.io/badge/X-@dynatechlab-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dynatechlab)
 
 </div>
 
@@ -98,7 +98,7 @@ Open to software development opportunities, cybersecurity collaborations, resear
 - **Company LinkedIn:** [DynaTech Labs](https://www.linkedin.com/company/dynatechlabs/)
 - **Website:** [Official portfolio](https://dynatech-website-eight.vercel.app/)
 - **Email:** [dynatechdesigns@gmail.com](mailto:dynatechdesigns@gmail.com)
-- **X:** [@Dynatechdesign](https://x.com/Dynatechdesign)
+- **X:** [@dynatechlab](https://x.com/dynatechlab)
 
 ---
 
